@@ -6,6 +6,7 @@
 * show palette: ctrl + shift + p
 * from edit mode to command mode: Esc
 * from command mode to edit mode: Enter
+* delete a cell: D,D
 
 
 
