@@ -3,6 +3,8 @@
 * show / hide sidebar: Ctrl + K, Ctrl + B
 * change layout: Alt + Shift + 1; Alt + Shift + 2
 * build python code with: Ctrl + B
+* once in python interactive window: use Ctrl + ,,l to send line, block to console
+
 
 
 
