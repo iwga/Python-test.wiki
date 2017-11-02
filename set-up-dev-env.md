@@ -5,3 +5,5 @@
 
 3. create a virtualenv `virtualenv --python "c:\python27\python.exe" env`
 
+4. activate the env `.\env\Scripts\activate`
+
