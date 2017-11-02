@@ -7,3 +7,7 @@
 
 4. activate the env `.\env\Scripts\activate`
 
+5. Now you can install isolated packages `pip install xxx`
+
+6. you can deactivate it `deactivate`
+
