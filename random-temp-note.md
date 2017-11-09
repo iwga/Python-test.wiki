@@ -12,6 +12,8 @@ https://pythonhosted.org/PyPDF2/
 http://stanford.edu/~mgorkove/cgi-bin/rpython_tutorials/tutorials.php
 
 http://www.xpdfreader.com/
+and patches to remove pdf protection: https://www.cs.cmu.edu/~dst/Adobe/Gallery/
+
 
 ```python
 import pyPdf
