@@ -5,7 +5,13 @@ import sys
 
 ### extract from pdf
 http://euske.github.io/pdfminer/index.html
+http://stanford.edu/~mgorkove/cgi-bin/rpython_tutorials/Using%20Python%20to%20Convert%20PDFs%20to%20Text%20Files.php
+https://www.binpress.com/tutorial/manipulating-pdfs-with-python/167
+https://github.com/timClicks/slate
+https://pythonhosted.org/PyPDF2/
+http://stanford.edu/~mgorkove/cgi-bin/rpython_tutorials/tutorials.php
 
+http://www.xpdfreader.com/
 
 ```python
 import pyPdf
