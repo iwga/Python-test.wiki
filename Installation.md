@@ -6,11 +6,11 @@
 
 
 * check python environment path
-`
+
 import os
 
 print(os.environ)
-`
+
 
 
 * check python search path (PYTHONPATH)
@@ -25,3 +25,5 @@ pip list
 
 pip freeze
 
+## install packages
+* pip install pyspark
