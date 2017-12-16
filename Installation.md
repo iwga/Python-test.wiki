@@ -6,14 +6,21 @@
 
 
 * check python environment path
+`python
 import os
 print(os.environ)
+`
+
 
 * check python search path (PYTHONPATH)
+
 import sys
+
 print(sys.path)
 
 * check python installed packages (under site-packages)
+
 pip list
+
 pip freeze
 
