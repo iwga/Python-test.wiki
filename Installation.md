@@ -8,6 +8,7 @@
 * check python environment path
 `
 import os
+
 print(os.environ)
 `
 
