@@ -26,6 +26,6 @@ pip list
 pip freeze
 
 ## install packages
-* pip install pyspark, pyarrow, numpy, scipy, scikit-learn
+* pip install pyspark, pyarrow, numpy, scipy, scikit-learn, spacy, jupyter
 * install visual c++ build tools: http://landinghub.visualstudio.com/visual-cpp-build-tools
 
