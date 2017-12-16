@@ -3,3 +3,17 @@
 * download sublime text from https://www.sublimetext.com/
 * download pycharm from https://www.jetbrains.com/pycharm/
 * download mySQL from https://www.mysql.com/downloads/
+
+
+* check python environment path
+import os
+print(os.environ)
+
+* check python search path (PYTHONPATH)
+import sys
+print(sys.path)
+
+* check python installed packages (under site-packages)
+pip list
+pip freeze
+
