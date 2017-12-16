@@ -6,7 +6,7 @@
 
 
 * check python environment path
-`python
+`
 import os
 print(os.environ)
 `
