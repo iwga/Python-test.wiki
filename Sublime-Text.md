@@ -23,7 +23,9 @@
 ## set up python env in sublime 3
 * install sublime3Repl 
 * modify C:\Users\ZichongW\AppData\Roaming\Sublime Text 3\Packages\SublimeREPL\config\Python\Main.sublime-menu if python executable is not found
-* create file \\Sublime Text 3\Packages\User\py27Repl.sublime-build
+* create file \\Sublime Text 3\Packages\User\py27Repl.sublime-build. see details from https://www.youtube.com/watch?v=rIl0mmYSPIc&t=8s
+
+
 
 `{
     "target": "run_existing_window_command", 
@@ -31,15 +33,8 @@
     "file": "config/Python/Main.sublime-menu"
 }
 `
-
-> {
-    "target": "run_existing_window_command", 
-    "id": "repl_python",
-    "file": "config/Python/Main.sublime-menu"
-}
-
 * follow this post to set up cursor move: https://stackoverflow.com/questions/37321456/how-to-send-cursor-to-the-next-line-with-sublime-keymap
-* send line use ctrl + enter
+* ctrl + b to fire up python console and send line use ctrl + enter
 
 
 
