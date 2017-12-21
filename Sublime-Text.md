@@ -32,7 +32,11 @@
 }
 `
 
-
+> {
+    "target": "run_existing_window_command", 
+    "id": "repl_python",
+    "file": "config/Python/Main.sublime-menu"
+}
 
 * follow this post to set up cursor move: https://stackoverflow.com/questions/37321456/how-to-send-cursor-to-the-next-line-with-sublime-keymap
 * send line use ctrl + enter
