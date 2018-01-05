@@ -12,3 +12,5 @@
 6. you can deactivate it `deactivate`
 
 7. set up your sys.path using .pth file: https://stackoverflow.com/questions/10738919/how-do-i-add-a-path-to-pythonpath-in-virtualenv
+
+8. os.environ["MKL_NUM_THREADS"] = "1"
