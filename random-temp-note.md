@@ -93,3 +93,7 @@ while True:
 
 
 ```
+
+# How to add external folder to python's site-packages?
+put a xxx.pth file under \site-packages\. Put external folder path in xxx.pth file.
+
