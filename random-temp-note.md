@@ -1,3 +1,30 @@
+
+
+### whenever pass value of dictionary, muse use deep copy because dict is mutable.
+see this example here: https://www.peterbe.com/plog/be-careful-with-using-dict-to-create-a-copy
+
+```python
+import copy
+    first = {'key': ['value']}
+    second1 = first.copy()
+    second2 = dict(first)
+    second3 = copy.deepcopy(first)
+    
+    second1['key'] is first['key']
+    second2['key'] is first['key']
+    second3['key'] is first['key']
+
+    second1['key'].append('1')
+    second2['key'].append('2')
+    second3['key'].append('3')
+
+    (second1['key'],
+    second2['key'],
+    second3['key'],
+    first['key'])
+```
+
+
 ### add a topic
 ```python
 import sys
