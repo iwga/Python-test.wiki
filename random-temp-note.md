@@ -1,4 +1,7 @@
-
+### apply a function to element of list
+```python
+map(str.strip, 'a, b'.split(','))
+```
 
 ### whenever pass value of dictionary, muse use deep copy because dict is mutable.
 see this example here: https://www.peterbe.com/plog/be-careful-with-using-dict-to-create-a-copy
